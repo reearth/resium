@@ -44,7 +44,7 @@ jobs:
       id-token: write # for npm provenance and trusted publishing
     steps:
       - uses: actions/checkout@v7.0.1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           # Node version is pinned in .node-version (shared by all workflows).
           # npm Trusted Publishing requires Node >=22.14 and npm >=11.5.1.
