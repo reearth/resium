@@ -48,7 +48,7 @@ jobs:
         with:
           # Node version is pinned in .node-version (shared by all workflows).
           # npm Trusted Publishing requires Node >=22.14 and npm >=11.5.1.
-          # Node 24 bundles npm 11.x, so the bundled npm is used as-is.
+          # Node 26 bundles npm 11.x, so the bundled npm is used as-is.
           node-version-file: ".node-version"
           registry-url: "https://registry.npmjs.org"
           cache: "npm"
