@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.29.0 - 2026-12-09
+
+### ci
+
+- Lock workflow dependencies with gh-actions-lock ([#831](https://github.com/reearth/resium/pull/831)) [`b982bb`](https://github.com/reearth/resium/commit/b982bb)
+
+### feat
+
+- Upgrade to Cesium 1.148, add CircleVectorPrimitive + monthly dep refresh ([#832](https://github.com/reearth/resium/pull/832)) [`5b972e`](https://github.com/reearth/resium/commit/5b972e)
+
 ## 1.28.0 - 2026-11-06
 
 ### feat
