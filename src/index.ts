@@ -44,6 +44,10 @@ export {
   default as ClassificationPrimitive,
   type ClassificationPrimitiveProps,
 } from "./ClassificationPrimitive";
+export {
+  default as CircleVectorPrimitive,
+  type CircleVectorPrimitiveProps,
+} from "./CircleVectorPrimitive";
 export { default as Clock, type ClockProps } from "./Clock";
 export { default as CloudCollection, type CloudCollectionProps } from "./CloudCollection";
 export { default as CorridorGraphics, type CorridorGraphicsProps } from "./CorridorGraphics";

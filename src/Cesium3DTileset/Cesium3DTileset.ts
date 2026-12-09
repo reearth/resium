@@ -163,6 +163,7 @@ const cesiumReadonlyProps = [
   "enablePick",
   "environmentMapOptions",
   "scene",
+  "vectorGeoJson",
 ] as const;
 
 export const cesiumEventProps = {

@@ -1,0 +1,176 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 1",
+        "zone": "residential"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.6122, 40.0418],
+            [-75.6115, 40.0418],
+            [-75.6115, 40.0425],
+            [-75.6122, 40.0425],
+            [-75.6122, 40.0418]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 2",
+        "zone": "commercial"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.61135, 40.0418],
+            [-75.61065, 40.0418],
+            [-75.61065, 40.0425],
+            [-75.61135, 40.0425],
+            [-75.61135, 40.0418]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 3",
+        "zone": "park"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.6105, 40.0418],
+            [-75.6098, 40.0418],
+            [-75.6098, 40.0425],
+            [-75.6105, 40.0425],
+            [-75.6105, 40.0418]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 4",
+        "zone": "commercial"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.6122, 40.04265],
+            [-75.6115, 40.04265],
+            [-75.6115, 40.04335],
+            [-75.6122, 40.04335],
+            [-75.6122, 40.04265]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 5",
+        "zone": "park"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.61135, 40.04265],
+            [-75.61065, 40.04265],
+            [-75.61065, 40.04335],
+            [-75.61135, 40.04335],
+            [-75.61135, 40.04265]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 6",
+        "zone": "residential"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.6105, 40.04265],
+            [-75.6098, 40.04265],
+            [-75.6098, 40.04335],
+            [-75.6105, 40.04335],
+            [-75.6105, 40.04265]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 7",
+        "zone": "park"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.6122, 40.0435],
+            [-75.6115, 40.0435],
+            [-75.6115, 40.0442],
+            [-75.6122, 40.0442],
+            [-75.6122, 40.0435]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 8",
+        "zone": "residential"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.61135, 40.0435],
+            [-75.61065, 40.0435],
+            [-75.61065, 40.0442],
+            [-75.61135, 40.0442],
+            [-75.61135, 40.0435]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Parcel 9",
+        "zone": "commercial"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-75.6105, 40.0435],
+            [-75.6098, 40.0435],
+            [-75.6098, 40.0442],
+            [-75.6105, 40.0442],
+            [-75.6105, 40.0435]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "asset": {
+    "version": "1.1"
+  },
+  "extensionsUsed": ["MAXAR_content_geojson"],
+  "extensionsRequired": ["MAXAR_content_geojson"],
+  "geometricError": 70,
+  "root": {
+    "boundingVolume": {
+      "region": [
+        -1.3196818446764564, 0.6988612484250655, -1.3196399567744086,
+        0.6989031363271134, 0, 10
+      ]
+    },
+    "geometricError": 0,
+    "refine": "ADD",
+    "content": {
+      "uri": "parcels.geojson"
+    }
+  }
+}
