@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.29.0 - 2026-12-09
+
+### feat
+
+- Support Cesium 1.148, bundled with the monthly dev-dep refresh ([#832](https://github.com/reearth/resium/pull/832)) [`5b972e`](https://github.com/reearth/resium/commit/5b972e)
+  - New `CircleVectorPrimitive` component (experimental in Cesium) draws points as screen-space circles. `radius`, `color`, `outlineColor` and `outlineWidth` take one value or a per-point function, and `filter` decides which points are drawn. Put `BufferPoint` children inside it, or pass a `BufferPointCollection` you manage as `collection`; several `CircleVectorPrimitive`s can style the same collection.
+  - New `vectorGeoJson` on `Cesium3DTileset` (experimental in Cesium) draws GeoJSON tile content as filled vector polygons instead of outlines. It is set when the tileset is created, so changing it recreates the tileset.
+  - New Storybook examples: `CircleVectorPrimitive` → Basic, DataDriven and SharedCollection, and `Cesium3DTileset` → FeatureLayers (showing and hiding a tileset's named groups through `tileset.featureLayers`) and VectorGeoJson.
+  - Heads-up for apps upgrading Cesium: CesiumJS 1.148 now targets ES2022 instead of ES2020, so your supported browsers need ES2022. resium's own bundle is unchanged.
+  - Cesium fixes that resium users get with this upgrade: unmounting a `Viewer` now releases its WebGL context, which helps apps that remount `<Viewer>`; a destroyed `Cesium3DTileset` no longer keeps its tiles in memory; and `Cesium3DTileset` (which loads via `fromUrl`) can now load 3D Tiles 2.0 tilesets.
+
+### chore
+
+- Development tooling only: Storybook 10.6.10, Vite 8.4.1, Vitest 5.1.2, ESLint 10.16.0, jsdom 31 and Playwright 1.65.2. CI and releases build on Node 26.14.0 (LTS). No change for consumers: `engines.node` stays `>=20.19.0` ([#832](https://github.com/reearth/resium/pull/832)) [`5b972e`](https://github.com/reearth/resium/commit/5b972e)
+
+### ci
+
+- Workflow actions are pinned to exact commits through a lockfile (`.github/workflows/actions.lock`) ([#831](https://github.com/reearth/resium/pull/831)) [`b982bb`](https://github.com/reearth/resium/commit/b982bb)
+
 ## 1.28.0 - 2026-11-06
 
 ### feat
