@@ -9,10 +9,10 @@
     "postinstall": "node -e \"require('fs').cpSync('node_modules/cesium/Build/Cesium','public/cesium',{recursive:true})\""
   },
   "dependencies": {
-    "cesium": "1.141.0",
-    "next": "16.2.6",
-    "react": "19.2.6",
-    "react-dom": "19.2.6",
-    "resium": "1.22.0"
+    "cesium": "1.148.1",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "resium": "1.29.0"
   }
 }
