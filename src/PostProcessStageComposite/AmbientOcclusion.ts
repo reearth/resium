@@ -1,4 +1,6 @@
 // @ignore
+import type { PostProcessStageCollection } from "cesium";
+
 import { createPostProcessStage } from "../core";
 
 import type { PostProcessStageCompositeProps } from "./PostProcessStageComposite";
@@ -18,7 +20,7 @@ export type AmbientOcclusionProps = PostProcessStageCompositeProps & Props;
 
 export const AmbientOcclusion = createPostProcessStage<Props>({
   name: "AmbientOcclusion",
-  create: (_props, collection) => collection.ambientOcclusion,
+  create: (_props, collection: PostProcessStageCollection) => collection.ambientOcclusion,
   props: [
     "ambientOcclusionOnly",
     "bias",
