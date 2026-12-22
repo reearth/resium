@@ -1,11 +1,9 @@
 // @ignore
-import type { PostProcessStageCollection } from "cesium";
-
 import { createPostProcessStage } from "../core";
 
 export const Fxaa = createPostProcessStage<unknown>({
   name: "Fxaa",
-  create: (_props, collection: PostProcessStageCollection) => collection.fxaa,
+  create: (_props, collection) => collection.fxaa,
   props: [],
 });
 

@@ -1,6 +1,4 @@
 // @ignore
-import type { PostProcessStageCollection } from "cesium";
-
 import { createPostProcessStage } from "../core";
 
 import type { PostProcessStageCompositeProps } from "./PostProcessStageComposite";
@@ -18,7 +16,7 @@ export type BloomProps = PostProcessStageCompositeProps & Props;
 
 export const Bloom = createPostProcessStage<Props>({
   name: "Bloom",
-  create: (_props, collection: PostProcessStageCollection) => collection.bloom,
+  create: (_props, collection) => collection.bloom,
   props: ["brightness", "contrast", "delta", "glowOnly", "sigma", "stepSize"],
   noMount: true,
 });
