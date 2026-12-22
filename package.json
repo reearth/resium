@@ -93,5 +93,38 @@
     "vitest": "5.1.2",
     "wait-on": "^9.5.1",
     "web-streams-polyfill": "^4.5.1"
+  },
+  "overrides": {
+    "@jest/reporters": {
+      "glob": "^14.0.6"
+    },
+    "@joshwooding/vite-plugin-react-docgen-typescript": {
+      "glob": "^14.0.6"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.8"
+    },
+    "adm-zip": "^0.6.1",
+    "eslint-plugin-import-x": "^4.20.3",
+    "inquirer": "8.2.7",
+    "jest-config": {
+      "glob": "^14.0.6"
+    },
+    "jest-runtime": {
+      "glob": "^14.0.6"
+    },
+    "reg-cli": {
+      "cross-spawn": "^7.1.1"
+    },
+    "reg-suit-core": {
+      "rimraf": {
+        "glob": "^14.0.6"
+      }
+    },
+    "test-exclude@>=7": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.8"
+    },
+    "uuid": "^11.1.1"
   }
 }
