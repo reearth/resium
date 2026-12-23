@@ -105,6 +105,7 @@
       "minimatch": "^11.0.8"
     },
     "adm-zip": "^0.6.1",
+    "domutils": "^4.1.0",
     "eslint-plugin-import-x": "^4.20.3",
     "inquirer": "8.2.7",
     "jest-config": {
