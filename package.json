@@ -96,10 +96,10 @@
   },
   "overrides": {
     "@jest/reporters": {
-      "glob": "^14.0.6"
+      "glob": "^15.0.0"
     },
     "@joshwooding/vite-plugin-react-docgen-typescript": {
-      "glob": "^14.0.6"
+      "glob": "^15.0.0"
     },
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.8"
@@ -109,21 +109,21 @@
     "eslint-plugin-import-x": "^4.20.3",
     "inquirer": "8.2.7",
     "jest-config": {
-      "glob": "^14.0.6"
+      "glob": "^15.0.0"
     },
     "jest-runtime": {
-      "glob": "^14.0.6"
+      "glob": "^15.0.0"
     },
     "reg-cli": {
       "cross-spawn": "^7.1.1"
     },
     "reg-suit-core": {
       "rimraf": {
-        "glob": "^14.0.6"
+        "glob": "^15.0.0"
       }
     },
     "test-exclude@>=7": {
-      "glob": "^14.0.6",
+      "glob": "^15.0.0",
       "minimatch": "^11.0.8"
     },
     "uuid": "^11.1.1"
